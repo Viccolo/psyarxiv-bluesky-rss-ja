@@ -6,7 +6,7 @@
   <description>psyarxivbot.bsky.social のポストから PsyArXiv 論文へのリンクを集め、日本語タイトル付きで配信する非公式RSSフィード</description>
   <language>ja</language>
   <item>
-    <title>音楽は認知課題の遂行能力を向上させるか、それとも阻害するか？ステージ1登録報告</title>
+    <title>音楽は認知課題の遂行能力を向上させるか、それとも低下させるか？ステージ1登録報告</title>
     <link>https://osf.io/nue8d</link>
     <guid isPermaLink="false">https://osf.io/nue8d#ja</guid>
     <pubDate>Fri, 27 Nov 2026 21:55:32 +0000</pubDate>
@@ -48,14 +48,14 @@
     <description>The Social Consequences of Ability Grouping in Schools</description>
   </item>
   <item>
-    <title>安定した基盤における認知変動：児童期・青年期の認知の揺らぎに関するナラティブレビューと認知変動の定量化実践ガイド</title>
+    <title>安定した基盤における認知の変動性：児童期および青年期の認知変動に関するナラティブレビューと認知変動性の定量化実践ガイド</title>
     <link>https://osf.io/5yqvk</link>
     <guid isPermaLink="false">https://osf.io/5yqvk#ja</guid>
     <pubDate>Mon, 23 Nov 2026 22:35:55 +0000</pubDate>
     <description>Cognitive variability on stable ground:  A narrative review of cognitive fluctuation in childhood and adolescence and hands-on tutorial in quantifying (cognitive) variability</description>
   </item>
   <item>
-    <title>瞬間的感情識別：瞬間的情動から区別される理論的一貫性のある指標</title>
+    <title>瞬間的感情識別：瞬間的情動から区別される理論的一貫性指標</title>
     <link>https://osf.io/kcygm</link>
     <guid isPermaLink="false">https://osf.io/kcygm#ja</guid>
     <pubDate>Mon, 23 Nov 2026 22:35:55 +0000</pubDate>
@@ -69,7 +69,7 @@
     <description>Feasibility of virtual reality in assessing functional communication in persons with aphasia</description>
   </item>
   <item>
-    <title>支援的コミュニケーションにおけるAIと人間の情報源帰属および知覚された共感：系統的レビューとメタアナリシス</title>
+    <title>支援的コミュニケーションにおけるAIと人間の情報源帰属および知覚された共感：系統的レビューとメタ分析</title>
     <link>https://osf.io/mb3rp</link>
     <guid isPermaLink="false">https://osf.io/mb3rp#ja</guid>
     <pubDate>Mon, 23 Nov 2026 22:35:54 +0000</pubDate>
@@ -83,14 +83,14 @@
     <description>Establishing the Observant Attention Trait</description>
   </item>
   <item>
-    <title>ステージ1登録報告：処理の水準と種類－知覚的符号化課題後の色-物体連合の想起における処理水準の検討</title>
+    <title>ステージ1登録報告：処理の水準と種類－知覚的符号化課題後の色－対象連合の想起における処理水準の検討</title>
     <link>https://osf.io/rfm8g</link>
     <guid isPermaLink="false">https://osf.io/rfm8g#ja</guid>
     <pubDate>Mon, 23 Nov 2026 22:35:54 +0000</pubDate>
     <description>Stage 1 Registered Report: Levels and Types of Processing: Levels of Processing for Recall of Color-Object Associations After Perceptual Encoding Tasks</description>
   </item>
   <item>
-    <title>無作為化装置の認知的および社会的起源</title>
+    <title>ランダム化装置の認知的および社会的起源</title>
     <link>https://osf.io/xbeac</link>
     <guid isPermaLink="false">https://osf.io/xbeac#ja</guid>
     <pubDate>Mon, 23 Nov 2026 22:35:54 +0000</pubDate>
@@ -104,21 +104,21 @@
     <description>“Huge if true”: Aspirational believing and the appeal of conspiracy theories</description>
   </item>
   <item>
-    <title>大規模言語モデルと言語発達：機能的情報交換性と子どもデータギャップの検討</title>
+    <title>大規模言語モデルと言語発達：機能的情報交換可能性と子ども–LLMデータギャップの検討</title>
     <link>https://osf.io/ny3qm</link>
     <guid isPermaLink="false">https://osf.io/ny3qm#ja</guid>
     <pubDate>Mon, 23 Nov 2026 22:35:53 +0000</pubDate>
     <description>Language at Scale: Functional Informational Interchangeability and the Child–LLM Data Gap</description>
   </item>
   <item>
-    <title>職場の無礼行為と抑うつ・不安気分の将来的影響に関する再検討：Caoら（2026年）の研究の再評価</title>
+    <title>職場の無礼行為と抑うつ・不安気分の間の疑わしい将来的影響：Caoら（2026年）の再評価</title>
     <link>https://osf.io/q5av4</link>
     <guid isPermaLink="false">https://osf.io/q5av4#ja</guid>
     <pubDate>Mon, 23 Nov 2026 22:35:53 +0000</pubDate>
     <description>Questionable prospective effects between workplace incivility and depressive and anxious mood: A reassessment of Cao et al. (2026)</description>
   </item>
   <item>
-    <title>プロリフィックの裏側：混合方法によるプロリフィックプラットフォーム労働者の経験調査に基づく倫理的研究指針</title>
+    <title>多様な手法によるProlificプラットフォーム労働者の経験調査に基づく倫理的研究指針の提案</title>
     <link>https://osf.io/t5j8w</link>
     <guid isPermaLink="false">https://osf.io/t5j8w#ja</guid>
     <pubDate>Mon, 23 Nov 2026 22:35:53 +0000</pubDate>
@@ -132,7 +132,7 @@
     <description>Do Scales Semantically Resemble the Sources They Cite? Embedding Analysis of Construct Proliferation in Five Anomy Instruments</description>
   </item>
   <item>
-    <title>リズムに生まれて：母胎および乳児の神経生理学におけるメタ安定的結合振動子の動的システムとしての研究</title>
+    <title>リズムに生まれて：母胎・乳児神経生理学におけるメタ安定的結合振動子の動的システムとしての研究</title>
     <link>https://osf.io/7abfn</link>
     <guid isPermaLink="false">https://osf.io/7abfn#ja</guid>
     <pubDate>Mon, 23 Nov 2026 22:35:52 +0000</pubDate>
@@ -167,7 +167,7 @@
     <description>Beyond Diagnostic Categories: Policy Implications of Dimensional Classification of Mental Disorders</description>
   </item>
   <item>
-    <title>AI生成の超リアルな人間顔における知覚される社会的特性のレビュー</title>
+    <title>AI生成の超写実的な人間の顔における知覚された社会的特性のレビュー</title>
     <link>https://osf.io/25sbx</link>
     <guid isPermaLink="false">https://osf.io/25sbx#ja</guid>
     <pubDate>Mon, 23 Nov 2026 11:09:57 +0000</pubDate>
@@ -223,7 +223,7 @@
     <description>The Development and Validation of a Scale of Epistemic and Aleatory Uncertainty.</description>
   </item>
   <item>
-    <title>ギャンブル関与のある地域サンプルにおけるシミュレーテッドギャンブル中の主観的および客観的覚醒指標の相互作用</title>
+    <title>ギャンブル関与のある地域サンプルにおけるシミュレーテッドギャンブル中の主観的覚醒と客観的覚醒指標の相互作用</title>
     <link>https://osf.io/6x3wd</link>
     <guid isPermaLink="false">https://osf.io/6x3wd#ja</guid>
     <pubDate>Tue, 17 Nov 2026 19:25:19 +0000</pubDate>
@@ -244,14 +244,14 @@
     <description>Experiential value neglect in hybrid choice is robust to learning and representational manipulations.</description>
   </item>
   <item>
-    <title>強化学習によるエネルギーに関する誤解の訂正と嗜好形成</title>
+    <title>強化学習によるエネルギーに関する誤解の修正と嗜好形成</title>
     <link>https://osf.io/7u56t</link>
     <guid isPermaLink="false">https://osf.io/7u56t#ja</guid>
     <pubDate>Mon, 16 Nov 2026 18:51:27 +0000</pubDate>
     <description>Correcting misconceptions and shaping preferences about energy with reinforcement learning</description>
   </item>
   <item>
-    <title>予測的空間制約が物体認識に与える影響</title>
+    <title>予測的空間制約が対象認識に与える影響</title>
     <link>https://osf.io/e34xt</link>
     <guid isPermaLink="false">https://osf.io/e34xt#ja</guid>
     <pubDate>Mon, 16 Nov 2026 18:51:27 +0000</pubDate>
@@ -265,7 +265,7 @@
     <description>How Interchangeable Are Webcam and Infrared Eye-Tracking Data in Educational Science Contexts? A Within-Participant Comparison in the Laboratory and at Home</description>
   </item>
   <item>
-    <title>誤情報感受性の次元性：一般的傾向か領域特異的傾向か？</title>
+    <title>誤情報受容性の次元性：一般的傾向か領域特異的傾向か？</title>
     <link>https://osf.io/vnwkg</link>
     <guid isPermaLink="false">https://osf.io/vnwkg#ja</guid>
     <pubDate>Mon, 16 Nov 2026 18:51:26 +0000</pubDate>
@@ -279,21 +279,21 @@
     <description>Benchmarking the Double-Entry Intraclass Correlation as an Index of the Similarity between Correlation Profiles</description>
   </item>
   <item>
-    <title>複数研究による制御室内空間の検討：NeuroDesign/NeuroArchitecture指標（NDIX）の実現可能性と感度の初期評価</title>
+    <title>複数研究による制御された屋内空間の検討：NeuroDesign/NeuroArchitecture指数（NDIX）の実現可能性と感度の初期評価</title>
     <link>https://osf.io/nced4</link>
     <guid isPermaLink="false">https://osf.io/nced4#ja</guid>
     <pubDate>Sun, 15 Nov 2026 21:56:19 +0000</pubDate>
     <description>Multi-study exploration across controlled indoor spaces: Initial evaluation of the feasibility and sensitivity of the NeuroDesign/NeuroArchitecture Index (NDIX)</description>
   </item>
   <item>
-    <title>自然への曝露から体験へ：自然の視覚が海馬傍回皮質を活性化し、自然感の主観的報告は外側後頭皮質活動の低下と関連する</title>
+    <title>曝露から体験へ：自然の視覚が海馬傍回皮質を活性化し、自然感の主観的報告は外側後頭皮質活動の減少と関連する</title>
     <link>https://osf.io/kzdtc</link>
     <guid isPermaLink="false">https://osf.io/kzdtc#ja</guid>
     <pubDate>Sun, 15 Nov 2026 21:56:19 +0000</pubDate>
     <description>From exposure to experience: Viewing nature activates parahippocampal cortex while subjective reports of naturalness are associated with reduced lateral occipital activity</description>
   </item>
   <item>
-    <title>建築環境と精神健康：リスクとレジリエンスの神経生物学的枠組み</title>
+    <title>構造環境と精神健康：リスクとレジリエンスの神経生物学的枠組み</title>
     <link>https://osf.io/2wqjs</link>
     <guid isPermaLink="false">https://osf.io/2wqjs#ja</guid>
     <pubDate>Sun, 15 Nov 2026 21:56:19 +0000</pubDate>
@@ -307,7 +307,7 @@
     <description>Near-Death Experiences and Near-Death-Like Experiences: A Comparative Synthesis and Implications for Their Interpretation</description>
   </item>
   <item>
-    <title>平静さと摂食障害の脆弱性：心理的素因と接近–回避バイアスの分離</title>
+    <title>平静心と摂食障害の脆弱性：心理的素因と接近–回避バイアスの分離</title>
     <link>https://osf.io/jenvh</link>
     <guid isPermaLink="false">https://osf.io/jenvh#ja</guid>
     <pubDate>Sun, 15 Nov 2026 21:56:19 +0000</pubDate>
@@ -321,21 +321,21 @@
     <description>From comparison to transformation: studying minds that learn from machines</description>
   </item>
   <item>
-    <title>未来を創る：スキーマがエピソードシミュレーションに果たす役割</title>
+    <title>未来を構築する：スキーマがエピソードシミュレーションに果たす役割</title>
     <link>https://osf.io/gmxby</link>
     <guid isPermaLink="false">https://osf.io/gmxby#ja</guid>
     <pubDate>Sun, 15 Nov 2026 17:25:34 +0000</pubDate>
     <description>Building the future: Schemas contribute to episodic simulation</description>
   </item>
   <item>
-    <title>速い目、鋭い目、それとも優れた目か？視覚知覚と高次認知の関連性の検討</title>
+    <title>速い目、鋭い目、あるいは優れた目か？視覚知覚と高次認知の関連性の検討</title>
     <link>https://osf.io/wu9er</link>
     <guid isPermaLink="false">https://osf.io/wu9er#ja</guid>
     <pubDate>Sat, 14 Nov 2026 23:34:54 +0000</pubDate>
     <description>Fast Eyes, Sharp Eyes, or Good Eyes? What Links Visual Perception to Higher-Order Cognition</description>
   </item>
   <item>
-    <title>身体活動のための自己実行可能な行動変容技法の理解、実践および適応：質的研究</title>
+    <title>身体活動のための自己実行可能な行動変容技法の理解、実践および適応に関する質的研究</title>
     <link>https://osf.io/y3fes</link>
     <guid isPermaLink="false">https://osf.io/y3fes#ja</guid>
     <pubDate>Fri, 13 Nov 2026 21:56:49 +0000</pubDate>
