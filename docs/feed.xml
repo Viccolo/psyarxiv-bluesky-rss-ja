@@ -6,14 +6,14 @@
   <description>psyarxivbot.bsky.social のポストから PsyArXiv 論文へのリンクを集め、日本語タイトル付きで配信する非公式RSSフィード</description>
   <language>ja</language>
   <item>
-    <title>行動を超えて：自閉症およびADHD評価のための強みとジェンダーを包摂した枠組み</title>
+    <title>行動を超えて：自閉症およびADHD評価のための強みとジェンダーを包摂する枠組み</title>
     <link>https://osf.io/w4v6y</link>
     <guid isPermaLink="false">https://osf.io/w4v6y#ja</guid>
     <pubDate>Mon, 30 Nov 2026 15:31:17 +0000</pubDate>
     <description>Beyond Behaviour: A Strengths- and Gender-Inclusive Framework for Autism and ADHD Assessment</description>
   </item>
   <item>
-    <title>持続的学習のための最適覚醒水準：外れ値に強いベイズ推論における重要な不確実性と仮説切り替え</title>
+    <title>持続的学習のための最適覚醒状態：外れ値に強いベイズ推論における重要な不確実性と仮説切り替え</title>
     <link>https://osf.io/nwg73</link>
     <guid isPermaLink="false">https://osf.io/nwg73#ja</guid>
     <pubDate>Mon, 30 Nov 2026 15:31:17 +0000</pubDate>
@@ -27,7 +27,7 @@
     <description>What Mary Knows: Separating Conceptual Understanding from Conceptual Relations through Language</description>
   </item>
   <item>
-    <title>ニコチン依存症の臨床的対応：精神保健および物質使用ケアにおける治療指針</title>
+    <title>ニコチン依存症の治療における臨床的指針：精神保健および物質使用ケアにおける対応策</title>
     <link>https://osf.io/4k75d</link>
     <guid isPermaLink="false">https://osf.io/4k75d#ja</guid>
     <pubDate>Sun, 29 Nov 2026 23:14:54 +0000</pubDate>
@@ -41,21 +41,21 @@
     <description>Interdisciplinarity will aid the study of Socioeconomic Inequality</description>
   </item>
   <item>
-    <title>期待調整手がかりは視覚刺激の変化によって誘発される眼運動抑制を軽減する</title>
+    <title>期待調整手がかりは視覚刺激の遷移によって誘発される眼運動抑制を緩和する</title>
     <link>https://osf.io/4jch9</link>
     <guid isPermaLink="false">https://osf.io/4jch9#ja</guid>
     <pubDate>Sun, 29 Nov 2026 17:25:52 +0000</pubDate>
     <description>Expectation-management cues attenuate oculomotor inhibition induced by visual stimulus transitions</description>
   </item>
   <item>
-    <title>フレーム輪郭の知覚だけではメデューサ効果は説明できない</title>
+    <title>メデューサ効果における枠輪郭の知覚だけでは不十分である</title>
     <link>https://osf.io/f7dbc</link>
     <guid isPermaLink="false">https://osf.io/f7dbc#ja</guid>
     <pubDate>Sun, 29 Nov 2026 17:25:52 +0000</pubDate>
     <description>Perceiving frame contours is not enough for the Medusa effect</description>
   </item>
   <item>
-    <title>Mega-SL：統計構造を横断する視覚的統計学習の大規模研究</title>
+    <title>Mega-SL：統計構造を横断する視覚的統計学習大規模研究</title>
     <link>https://osf.io/7d3zp</link>
     <guid isPermaLink="false">https://osf.io/7d3zp#ja</guid>
     <pubDate>Sun, 29 Nov 2026 17:25:52 +0000</pubDate>
@@ -69,14 +69,14 @@
     <description>A Brief New Measure of Elementary School Children’s Affect and Cognition About Math</description>
   </item>
   <item>
-    <title>生成AI時代における人間知能（HQ）：主体性・発達・認知的責任のための「人間優先」心理学的枠組み</title>
+    <title>生成AI時代における人間知能（HQ）：主体性、発達、認知的責任のための「人間優先」心理学的枠組み</title>
     <link>https://osf.io/97ah5</link>
     <guid isPermaLink="false">https://osf.io/97ah5#ja</guid>
     <pubDate>Sun, 29 Nov 2026 17:25:51 +0000</pubDate>
     <description>Human Intelligence (HQ) in the Age of Generative AI: A “Human First” Psychological Framework for Agency, Development, and Cognitive Responsibility</description>
   </item>
   <item>
-    <title>子どもの有無がパートナーの幸福感の連関を強化するかどうかの検討</title>
+    <title>子どもの有無がパートナー間の幸福感の連結性に与える影響</title>
     <link>https://osf.io/mhxvz</link>
     <guid isPermaLink="false">https://osf.io/mhxvz#ja</guid>
     <pubDate>Sun, 29 Nov 2026 17:25:51 +0000</pubDate>
@@ -111,7 +111,7 @@
     <description>Sense of Agency does not influence Memory: Investigation using Intentional Binding Paradigm</description>
   </item>
   <item>
-    <title>成人のADHDにおける遅延ではなく不安定性の原因：ドリフト拡散モデルと機械学習を統合した計算的フェノタイピングの枠組み</title>
+    <title>成人のADHDにおける不一致性の原因：ドリフト拡散モデルと機械学習を統合した計算的フェノタイピングの枠組み</title>
     <link>https://osf.io/fjwcg</link>
     <guid isPermaLink="false">https://osf.io/fjwcg#ja</guid>
     <pubDate>Fri, 27 Nov 2026 21:55:31 +0000</pubDate>
@@ -125,7 +125,7 @@
     <description>The Social Consequences of Ability Grouping in Schools</description>
   </item>
   <item>
-    <title>安定した基盤における認知の変動性：児童期・思春期の認知変動に関するナラティブレビューと認知変動性の定量化実践ガイド</title>
+    <title>安定した基盤における認知変動：児童期および思春期の認知変動に関するナラティブレビューと認知変動の定量化実践チュートリアル</title>
     <link>https://osf.io/5yqvk</link>
     <guid isPermaLink="false">https://osf.io/5yqvk#ja</guid>
     <pubDate>Mon, 23 Nov 2026 22:35:55 +0000</pubDate>
@@ -160,7 +160,7 @@
     <description>Establishing the Observant Attention Trait</description>
   </item>
   <item>
-    <title>ステージ1登録報告：処理の水準と種類－知覚符号化課題後の色-物体連合の想起における処理水準の検討</title>
+    <title>ステージ1登録報告：処理の水準と種類―知覚的符号化課題後の色-物体連合の想起における処理水準の検討</title>
     <link>https://osf.io/rfm8g</link>
     <guid isPermaLink="false">https://osf.io/rfm8g#ja</guid>
     <pubDate>Mon, 23 Nov 2026 22:35:54 +0000</pubDate>
@@ -174,7 +174,7 @@
     <description>The cognitive and social origins of randomization devices</description>
   </item>
   <item>
-    <title>「もし本当ならすごい」：願望的信念と陰謀論の魅力</title>
+    <title>「もし本当ならば大変なことだ」：願望的信念と陰謀論の魅力</title>
     <link>https://osf.io/np9h6</link>
     <guid isPermaLink="false">https://osf.io/np9h6#ja</guid>
     <pubDate>Mon, 23 Nov 2026 22:35:54 +0000</pubDate>
@@ -195,7 +195,7 @@
     <description>Questionable prospective effects between workplace incivility and depressive and anxious mood: A reassessment of Cao et al. (2026)</description>
   </item>
   <item>
-    <title>多様な手法によるProlificプラットフォーム労働者の経験調査に基づく倫理的研究指針の提案</title>
+    <title>プロリフィックの裏側：混合方法によるプラットフォーム労働者の経験に基づく倫理的研究指針</title>
     <link>https://osf.io/t5j8w</link>
     <guid isPermaLink="false">https://osf.io/t5j8w#ja</guid>
     <pubDate>Mon, 23 Nov 2026 22:35:53 +0000</pubDate>
@@ -209,28 +209,28 @@
     <description>Do Scales Semantically Resemble the Sources They Cite? Embedding Analysis of Construct Proliferation in Five Anomy Instruments</description>
   </item>
   <item>
-    <title>リズムに生まれて：母胎・乳児神経生理学におけるメタ安定的結合振動子の動的システムとしての検討</title>
+    <title>リズムに生まれて：母体・胎児・乳児の神経生理学におけるメタ安定的結合振動子の動的システムとしての解析</title>
     <link>https://osf.io/7abfn</link>
     <guid isPermaLink="false">https://osf.io/7abfn#ja</guid>
     <pubDate>Mon, 23 Nov 2026 22:35:52 +0000</pubDate>
     <description>Born on Rhythms: Mother–Foetus and -Infant Neurophysiology as a Dynamic System of Metastable Coupled Oscillators</description>
   </item>
   <item>
-    <title>現状の検討：現象学的精神病理学における方法論的考察</title>
+    <title>現象学的精神病理学に関する方法論的考察の現状</title>
     <link>https://osf.io/h5kwj</link>
     <guid isPermaLink="false">https://osf.io/h5kwj#ja</guid>
     <pubDate>Mon, 23 Nov 2026 22:35:52 +0000</pubDate>
     <description>The State of Play: Methodological Reflections on Phenomenological Psychopathology</description>
   </item>
   <item>
-    <title>反応的攻撃性の二者的視点：兄弟間相互作用における時間的行動および神経動態</title>
+    <title>反応的攻撃性の二者視点：兄弟間相互作用における時間的行動および神経動態の解析</title>
     <link>https://osf.io/wnu89</link>
     <guid isPermaLink="false">https://osf.io/wnu89#ja</guid>
     <pubDate>Mon, 23 Nov 2026 22:35:52 +0000</pubDate>
     <description>A Dyadic Perspective on Reactive Aggression: Temporal Behavioral and Neural Dynamics in Sibling Interactions</description>
   </item>
   <item>
-    <title>構成概念の出現追跡：生成的心理計測を用いたトランスフォーマー解釈可能性における意味からメカニズムへの展開</title>
+    <title>構成概念の出現追跡：生成的心理計測を通じたトランスフォーマー解釈可能性における意味からメカニズムへの展開</title>
     <link>https://osf.io/m4c8v</link>
     <guid isPermaLink="false">https://osf.io/m4c8v#ja</guid>
     <pubDate>Mon, 23 Nov 2026 11:09:58 +0000</pubDate>
@@ -244,7 +244,7 @@
     <description>Beyond Diagnostic Categories: Policy Implications of Dimensional Classification of Mental Disorders</description>
   </item>
   <item>
-    <title>AI生成の超写実的人間顔における知覚された社会的特性のレビュー</title>
+    <title>AI生成の超リアルな人間顔における知覚された社会的特性のレビュー</title>
     <link>https://osf.io/25sbx</link>
     <guid isPermaLink="false">https://osf.io/25sbx#ja</guid>
     <pubDate>Mon, 23 Nov 2026 11:09:57 +0000</pubDate>
@@ -321,7 +321,7 @@
     <description>Experiential value neglect in hybrid choice is robust to learning and representational manipulations.</description>
   </item>
   <item>
-    <title>強化学習によるエネルギーに関する誤解の是正と嗜好形成</title>
+    <title>強化学習によるエネルギーに関する誤解の修正と嗜好形成</title>
     <link>https://osf.io/7u56t</link>
     <guid isPermaLink="false">https://osf.io/7u56t#ja</guid>
     <pubDate>Mon, 16 Nov 2026 18:51:27 +0000</pubDate>
@@ -342,14 +342,14 @@
     <description>How Interchangeable Are Webcam and Infrared Eye-Tracking Data in Educational Science Contexts? A Within-Participant Comparison in the Laboratory and at Home</description>
   </item>
   <item>
-    <title>誤情報受容性の次元性：一般的傾向か領域特異的傾向か？</title>
+    <title>誤情報への感受性の次元性：一般的傾向か領域特異的傾向か？</title>
     <link>https://osf.io/vnwkg</link>
     <guid isPermaLink="false">https://osf.io/vnwkg#ja</guid>
     <pubDate>Mon, 16 Nov 2026 18:51:26 +0000</pubDate>
     <description>The Dimensionality of Misinformation Susceptibility: General Disposition or Domain-Specific Tendencies?</description>
   </item>
   <item>
-    <title>相関プロファイルの類似性指標としての二重入力型クラス内相関係数のベンチマーキング</title>
+    <title>相関プロファイルの類似性指標としての二重入力型群内相関係数のベンチマーキング</title>
     <link>https://osf.io/cq2ma</link>
     <guid isPermaLink="false">https://osf.io/cq2ma#ja</guid>
     <pubDate>Mon, 16 Nov 2026 18:51:26 +0000</pubDate>
