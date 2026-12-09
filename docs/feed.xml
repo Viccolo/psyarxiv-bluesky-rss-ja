@@ -6,7 +6,7 @@
   <description>psyarxivbot.bsky.social のポストから PsyArXiv 論文へのリンクを集め、日本語タイトル付きで配信する非公式RSSフィード</description>
   <language>ja</language>
   <item>
-    <title>行動を超えて：自閉症およびADHD評価のための強みとジェンダーを包摂する枠組み</title>
+    <title>行動を超えて：自閉症およびADHD評価のための強みとジェンダーを包摂した枠組み</title>
     <link>https://osf.io/w4v6y</link>
     <guid isPermaLink="false">https://osf.io/w4v6y#ja</guid>
     <pubDate>Mon, 30 Nov 2026 15:31:17 +0000</pubDate>
@@ -41,14 +41,14 @@
     <description>Interdisciplinarity will aid the study of Socioeconomic Inequality</description>
   </item>
   <item>
-    <title>期待管理手がかりが視覚刺激の変化によって誘発される眼運動抑制を緩和する</title>
+    <title>期待調整手がかりは視覚刺激の変化によって誘発される眼運動抑制を軽減する</title>
     <link>https://osf.io/4jch9</link>
     <guid isPermaLink="false">https://osf.io/4jch9#ja</guid>
     <pubDate>Sun, 29 Nov 2026 17:25:52 +0000</pubDate>
     <description>Expectation-management cues attenuate oculomotor inhibition induced by visual stimulus transitions</description>
   </item>
   <item>
-    <title>メデューサ効果における枠輪郭の知覚だけでは不十分である</title>
+    <title>フレーム輪郭の知覚だけではメデューサ効果は説明できない</title>
     <link>https://osf.io/f7dbc</link>
     <guid isPermaLink="false">https://osf.io/f7dbc#ja</guid>
     <pubDate>Sun, 29 Nov 2026 17:25:52 +0000</pubDate>
@@ -62,7 +62,7 @@
     <description>Mega-SL: A Visual Statistical Learning Megastudy Across Statistical Structures</description>
   </item>
   <item>
-    <title>小学生の数学に対する感情と認知を測る新しい簡易尺度</title>
+    <title>小学生の数学に関する感情と認知を簡潔に測定する新尺度</title>
     <link>https://osf.io/3bj6a</link>
     <guid isPermaLink="false">https://osf.io/3bj6a#ja</guid>
     <pubDate>Sun, 29 Nov 2026 17:25:52 +0000</pubDate>
@@ -76,21 +76,21 @@
     <description>Human Intelligence (HQ) in the Age of Generative AI: A “Human First” Psychological Framework for Agency, Development, and Cognitive Responsibility</description>
   </item>
   <item>
-    <title>子どもの有無がパートナー間の幸福感の連結性に与える影響</title>
+    <title>子どもの有無がパートナーの幸福感の連関を強化するかどうかの検討</title>
     <link>https://osf.io/mhxvz</link>
     <guid isPermaLink="false">https://osf.io/mhxvz#ja</guid>
     <pubDate>Sun, 29 Nov 2026 17:25:51 +0000</pubDate>
     <description>Does Having a Child Strengthen the Connection Between Partners’ Well-Being?</description>
   </item>
   <item>
-    <title>音楽は認知課題の遂行に改善効果をもたらすか、それとも障害を与えるか？ステージ1登録報告</title>
+    <title>音楽は認知課題の遂行能力を向上させるか、それとも阻害するか？ステージ1登録報告</title>
     <link>https://osf.io/nue8d</link>
     <guid isPermaLink="false">https://osf.io/nue8d#ja</guid>
     <pubDate>Fri, 27 Nov 2026 21:55:32 +0000</pubDate>
     <description>Does music improve or impair cognitive task performance? A Stage 1 Registered Report</description>
   </item>
   <item>
-    <title>自己の世界化：無我のパターン理論の生態学的構成</title>
+    <title>自己の世界化：自己無我のパターン理論の生態学的構成</title>
     <link>https://osf.io/k4eja</link>
     <guid isPermaLink="false">https://osf.io/k4eja#ja</guid>
     <pubDate>Fri, 27 Nov 2026 21:55:32 +0000</pubDate>
@@ -104,7 +104,7 @@
     <description>Autism Research&#x27;s Green Screen: Representationalism and the Political Economy of &#x27;Normal&#x27; Environments</description>
   </item>
   <item>
-    <title>意図的結合パラダイムを用いた主体感覚が記憶に与える影響の検討</title>
+    <title>意図的結合パラダイムを用いた自己主体感が記憶に与える影響の検討</title>
     <link>https://osf.io/dpykw</link>
     <guid isPermaLink="false">https://osf.io/dpykw#ja</guid>
     <pubDate>Fri, 27 Nov 2026 21:55:31 +0000</pubDate>
@@ -125,7 +125,7 @@
     <description>The Social Consequences of Ability Grouping in Schools</description>
   </item>
   <item>
-    <title>安定した基盤における認知変動：児童期・思春期の認知変動に関するナラティブレビューと認知変動の定量化実践ガイド</title>
+    <title>安定した基盤における認知の変動性：児童期・思春期の認知変動に関するナラティブレビューと認知変動性の定量化実践ガイド</title>
     <link>https://osf.io/5yqvk</link>
     <guid isPermaLink="false">https://osf.io/5yqvk#ja</guid>
     <pubDate>Mon, 23 Nov 2026 22:35:55 +0000</pubDate>
@@ -146,7 +146,7 @@
     <description>Feasibility of virtual reality in assessing functional communication in persons with aphasia</description>
   </item>
   <item>
-    <title>支援的コミュニケーションにおけるAI対人間の情報源帰属と知覚された共感：系統的レビューとメタ分析</title>
+    <title>支援的コミュニケーションにおけるAIと人間の情報源帰属および知覚された共感：系統的レビューとメタ分析</title>
     <link>https://osf.io/mb3rp</link>
     <guid isPermaLink="false">https://osf.io/mb3rp#ja</guid>
     <pubDate>Mon, 23 Nov 2026 22:35:54 +0000</pubDate>
@@ -195,7 +195,7 @@
     <description>Questionable prospective effects between workplace incivility and depressive and anxious mood: A reassessment of Cao et al. (2026)</description>
   </item>
   <item>
-    <title>プロリフィックの裏側：混合方法によるプラットフォーム労働者の経験調査に基づく倫理的研究ガイドライン</title>
+    <title>多様な手法によるProlificプラットフォーム労働者の経験調査に基づく倫理的研究指針の提案</title>
     <link>https://osf.io/t5j8w</link>
     <guid isPermaLink="false">https://osf.io/t5j8w#ja</guid>
     <pubDate>Mon, 23 Nov 2026 22:35:53 +0000</pubDate>
@@ -209,14 +209,14 @@
     <description>Do Scales Semantically Resemble the Sources They Cite? Embedding Analysis of Construct Proliferation in Five Anomy Instruments</description>
   </item>
   <item>
-    <title>リズムに生まれて：母胎および乳児の神経生理学におけるメタ安定結合振動子の動的システムとしての研究</title>
+    <title>リズムに生まれて：母胎・乳児神経生理学におけるメタ安定的結合振動子の動的システムとしての検討</title>
     <link>https://osf.io/7abfn</link>
     <guid isPermaLink="false">https://osf.io/7abfn#ja</guid>
     <pubDate>Mon, 23 Nov 2026 22:35:52 +0000</pubDate>
     <description>Born on Rhythms: Mother–Foetus and -Infant Neurophysiology as a Dynamic System of Metastable Coupled Oscillators</description>
   </item>
   <item>
-    <title>現象学的精神病理学に関する方法論的考察の現状</title>
+    <title>現状の検討：現象学的精神病理学における方法論的考察</title>
     <link>https://osf.io/h5kwj</link>
     <guid isPermaLink="false">https://osf.io/h5kwj#ja</guid>
     <pubDate>Mon, 23 Nov 2026 22:35:52 +0000</pubDate>
@@ -244,7 +244,7 @@
     <description>Beyond Diagnostic Categories: Policy Implications of Dimensional Classification of Mental Disorders</description>
   </item>
   <item>
-    <title>AI生成の超写実的な人間の顔における知覚された社会的特性のレビュー</title>
+    <title>AI生成の超写実的人間顔における知覚された社会的特性のレビュー</title>
     <link>https://osf.io/25sbx</link>
     <guid isPermaLink="false">https://osf.io/25sbx#ja</guid>
     <pubDate>Mon, 23 Nov 2026 11:09:57 +0000</pubDate>
@@ -293,7 +293,7 @@
     <description>Humans’ reasons for and against eating animals</description>
   </item>
   <item>
-    <title>認識的不確実性と偶発的不確実性の尺度の開発と検証</title>
+    <title>認識的不確実性および偶然的不確実性尺度の開発と検証</title>
     <link>https://osf.io/27enb</link>
     <guid isPermaLink="false">https://osf.io/27enb#ja</guid>
     <pubDate>Wed, 18 Nov 2026 18:05:55 +0000</pubDate>
@@ -335,7 +335,7 @@
     <description>How Predictive Spatial Constraints Shape Object Recognition</description>
   </item>
   <item>
-    <title>教育科学の文脈におけるウェブカメラと赤外線視線追跡データの交換可能性：実験室および自宅での同一参加者内比較</title>
+    <title>教育科学領域におけるウェブカメラと赤外線視線追跡データの交換可能性：実験室および自宅環境における同一参加者内比較</title>
     <link>https://osf.io/bxuwv</link>
     <guid isPermaLink="false">https://osf.io/bxuwv#ja</guid>
     <pubDate>Mon, 16 Nov 2026 18:51:27 +0000</pubDate>
