@@ -5,68 +5,6 @@
   <link>https://bsky.app/profile/psyarxivbot.bsky.social</link>
   <description>psyarxivbot.bsky.social のポストから PsyArXiv 論文へのリンクを集め、日本語タイトル付きで配信する非公式RSSフィード</description>
   <language>ja</language>
-  <item>
-    <title>行動を超えて：自閉症およびADHD評価のための強みとジェンダーを包含する枠組み</title>
-    <link>https://osf.io/w4v6y</link>
-    <guid isPermaLink="false">https://osf.io/w4v6y#ja</guid>
-    <pubDate>Mon, 30 Nov 2026 15:31:17 +0000</pubDate>
-    <description>Beyond Behaviour: A Strengths- and Gender-Inclusive Framework for Autism and ADHD Assessment</description>
-  </item>
-  <item>
-    <title>持続的学習のための最適覚醒状態：外れ値に強いベイズ推論における重要な不確実性と仮説切り替え</title>
-    <link>https://osf.io/nwg73</link>
-    <guid isPermaLink="false">https://osf.io/nwg73#ja</guid>
-    <pubDate>Mon, 30 Nov 2026 15:31:17 +0000</pubDate>
-    <description>Optimal Arousal for Sustained Learning: Critical Uncertainty and Hypothesis Switching in Outlier-Robust Bayesian Inference</description>
-  </item>
-  <item>
-    <title>メアリーの知識：言語を通じた概念理解と概念関係の分離</title>
-    <link>https://osf.io/m2abg</link>
-    <guid isPermaLink="false">https://osf.io/m2abg#ja</guid>
-    <pubDate>Sun, 29 Nov 2026 23:14:54 +0000</pubDate>
-    <description>What Mary Knows: Separating Conceptual Understanding from Conceptual Relations through Language</description>
-  </item>
-  <item>
-    <title>ニコチン依存症の臨床的対応：精神保健および物質使用ケアにおける治療指針</title>
-    <link>https://osf.io/4k75d</link>
-    <guid isPermaLink="false">https://osf.io/4k75d#ja</guid>
-    <pubDate>Sun, 29 Nov 2026 23:14:54 +0000</pubDate>
-    <description>Navigating Nicotine: Clinical Recommendations for Treating Nicotine Use in Mental Health and Substance Use Care</description>
-  </item>
-  <item>
-    <title>学際的アプローチが社会経済的不平等の研究を促進する</title>
-    <link>https://osf.io/zdnkj</link>
-    <guid isPermaLink="false">https://osf.io/zdnkj#ja</guid>
-    <pubDate>Sun, 29 Nov 2026 17:25:52 +0000</pubDate>
-    <description>Interdisciplinarity will aid the study of Socioeconomic Inequality</description>
-  </item>
-  <item>
-    <title>期待管理手がかりが視覚刺激の変化によって引き起こされる眼運動抑制を緩和する</title>
-    <link>https://osf.io/4jch9</link>
-    <guid isPermaLink="false">https://osf.io/4jch9#ja</guid>
-    <pubDate>Sun, 29 Nov 2026 17:25:52 +0000</pubDate>
-    <description>Expectation-management cues attenuate oculomotor inhibition induced by visual stimulus transitions</description>
-  </item>
-  <item>
-    <title>フレーム輪郭の知覚だけではメデューサ効果は説明できない</title>
-    <link>https://osf.io/f7dbc</link>
-    <guid isPermaLink="false">https://osf.io/f7dbc#ja</guid>
-    <pubDate>Sun, 29 Nov 2026 17:25:52 +0000</pubDate>
-    <description>Perceiving frame contours is not enough for the Medusa effect</description>
-  </item>
-  <item>
-    <title>Mega-SL：統計構造を横断する視覚的統計学習の大規模研究</title>
-    <link>https://osf.io/7d3zp</link>
-    <guid isPermaLink="false">https://osf.io/7d3zp#ja</guid>
-    <pubDate>Sun, 29 Nov 2026 17:25:52 +0000</pubDate>
-    <description>Mega-SL: A Visual Statistical Learning Megastudy Across Statistical Structures</description>
-  </item>
-  <item>
-    <title>小学生の数学に対する感情と認知を簡潔に測定する新尺度</title>
-    <link>https://osf.io/3bj6a</link>
-    <guid isPermaLink="false">https://osf.io/3bj6a#ja</guid>
-    <pubDate>Sun, 29 Nov 2026 17:25:52 +0000</pubDate>
-    <description>A Brief New Measure of Elementary School Children’s Affect and Cognition About Math</description>
-  </item>
+
 </channel>
 </rss>
